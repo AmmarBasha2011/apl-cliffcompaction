@@ -1,0 +1,20 @@
+{
+  "name": "cliffcompaction",
+  "package": "cliffcompaction",
+  "version": "1.0.0",
+  "title": "مكتبة cliffcompaction للغة APL",
+  "description": "مكتبة cliffcompaction للغة APL. كلمات عربية للغة APL تلف حزمة cliffcompaction.",
+  "entry": "cliffcompaction_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cliffcompaction"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cliffcompaction"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cliffcompaction"
+}
